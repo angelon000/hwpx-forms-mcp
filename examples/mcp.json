@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hwpx-forms": {
+      "type": "http",
+      "url": "https://hwpx.peopleasso.com/mcp"
+    }
+  }
+}
